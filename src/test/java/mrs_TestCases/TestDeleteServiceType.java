@@ -1,0 +1,43 @@
+package mrs_TestCases;
+
+import org.testng.annotations.Test;
+
+import mrs_PageObject.AppointmentSchedulingServices;
+import mrs_PageObject.DeleteServiceTypePage;
+import mrs_PageObject.Login_Page;
+import mrs_PageObject.ManageServices;
+import mrs_PageObject.ServiceTableActionMethods;
+import mrs_library.FrameworkLibrary;
+
+/*
+ * This test case will delete the existing service type
+ *
+ */
+@Test
+public class TestDeleteServiceType extends FrameworkLibrary {
+	
+	public void validateModifyServiceData() throws Exception {
+			
+		Login_Page lp = new Login_Page(driver);
+		lp.waitForPageToLoad();
+		lp.loginValidUser(prop.getProperty("username"), prop.getProperty("password"), "Inpatient Ward");
+		
+		AppointmentSchedulingServices app = new AppointmentSchedulingServices(driver);
+		app.waitForPageToLoad();
+		app.navigateToScedulingServices("Appointment Scheduling");
+	
+		ManageServices msp = new ManageServices(driver);
+		msp.waitForPageToLoad();
+		msp.navigateToManageServices("Manage Service Types");
+		
+//		ServiceTableActionMethods sta = new ServiceTableActionMethods(driver);
+//		sta.pageNumberforEditService("nullTes");
+		
+		DeleteServiceTypePage dst = new DeleteServiceTypePage(driver);
+		dst.waitForPageToLoad();
+        dst.deleteService("ugpGv"); 
+       
+    }
+	
+
+}

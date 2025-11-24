@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-05T10:06:09 GMT-05:00" name="Suite" finished-at="2025-09-05T10:06:25 GMT-05:00" duration-ms="15522">
+    <groups>
+    </groups>
+    <test started-at="2025-09-05T10:06:09 GMT-05:00" name="Test" finished-at="2025-09-05T10:06:25 GMT-05:00" duration-ms="15522">
+      <class name="mrs_TestCases.TestDeleteServiceType">
+        <test-method is-config="true" signature="setUP()[pri:0, instance:mrs_TestCases.TestDeleteServiceType@229f66ed]" started-at="2025-09-05T10:06:09 GMT-05:00" name="setUP" finished-at="2025-09-05T10:06:13 GMT-05:00" duration-ms="4066" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUP -->
+        <test-method signature="validateModifyServiceData()[pri:0, instance:mrs_TestCases.TestDeleteServiceType@229f66ed]" started-at="2025-09-05T10:06:13 GMT-05:00" name="validateModifyServiceData" finished-at="2025-09-05T10:06:25 GMT-05:00" duration-ms="11370" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateModifyServiceData -->
+      </class> <!-- mrs_TestCases.TestDeleteServiceType -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
