@@ -1,21 +1,53 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-09-05T10:06:09 GMT-05:00" name="Suite" finished-at="2025-09-05T10:06:25 GMT-05:00" duration-ms="15522">
+  <suite started-at="2025-11-24T20:33:41 GMT-06:00" name="Suite" finished-at="2025-11-24T20:34:33 GMT-06:00" duration-ms="51388">
     <groups>
     </groups>
-    <test started-at="2025-09-05T10:06:09 GMT-05:00" name="Test" finished-at="2025-09-05T10:06:25 GMT-05:00" duration-ms="15522">
+    <test started-at="2025-11-24T20:33:41 GMT-06:00" name="Test" finished-at="2025-11-24T20:34:33 GMT-06:00" duration-ms="51388">
       <class name="mrs_TestCases.TestDeleteServiceType">
-        <test-method is-config="true" signature="setUP()[pri:0, instance:mrs_TestCases.TestDeleteServiceType@229f66ed]" started-at="2025-09-05T10:06:09 GMT-05:00" name="setUP" finished-at="2025-09-05T10:06:13 GMT-05:00" duration-ms="4066" status="PASS">
+        <test-method is-config="true" signature="setUP()[pri:0, instance:mrs_TestCases.TestDeleteServiceType@3b0090a4]" started-at="2025-11-24T20:34:20 GMT-06:00" name="setUP" finished-at="2025-11-24T20:34:23 GMT-06:00" duration-ms="3078" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUP -->
-        <test-method signature="validateModifyServiceData()[pri:0, instance:mrs_TestCases.TestDeleteServiceType@229f66ed]" started-at="2025-09-05T10:06:13 GMT-05:00" name="validateModifyServiceData" finished-at="2025-09-05T10:06:25 GMT-05:00" duration-ms="11370" status="PASS">
+        <test-method signature="validateModifyServiceData()[pri:0, instance:mrs_TestCases.TestDeleteServiceType@3b0090a4]" started-at="2025-11-24T20:34:23 GMT-06:00" name="validateModifyServiceData" finished-at="2025-11-24T20:34:33 GMT-06:00" duration-ms="9962" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- validateModifyServiceData -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:mrs_TestCases.TestDeleteServiceType@3b0090a4]" started-at="2025-11-24T20:34:33 GMT-06:00" name="tearDown" finished-at="2025-11-24T20:34:33 GMT-06:00" duration-ms="174" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
       </class> <!-- mrs_TestCases.TestDeleteServiceType -->
+      <class name="mrs_TestCases.TestAddNewService">
+        <test-method is-config="true" signature="setUP()[pri:0, instance:mrs_TestCases.TestAddNewService@477b4cdf]" started-at="2025-11-24T20:33:41 GMT-06:00" name="setUP" finished-at="2025-11-24T20:33:46 GMT-06:00" duration-ms="4195" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUP -->
+        <test-method signature="validateAddNewService()[pri:0, instance:mrs_TestCases.TestAddNewService@477b4cdf]" started-at="2025-11-24T20:33:46 GMT-06:00" name="validateAddNewService" finished-at="2025-11-24T20:34:11 GMT-06:00" duration-ms="25103" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateAddNewService -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:mrs_TestCases.TestAddNewService@477b4cdf]" started-at="2025-11-24T20:34:11 GMT-06:00" name="tearDown" finished-at="2025-11-24T20:34:11 GMT-06:00" duration-ms="210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- mrs_TestCases.TestAddNewService -->
+      <class name="mrs_TestCases.TestModifyServiceData">
+        <test-method is-config="true" signature="setUP()[pri:0, instance:mrs_TestCases.TestModifyServiceData@179ece50]" started-at="2025-11-24T20:34:11 GMT-06:00" name="setUP" finished-at="2025-11-24T20:34:14 GMT-06:00" duration-ms="3285" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUP -->
+        <test-method signature="validateModifyServiceData()[pri:0, instance:mrs_TestCases.TestModifyServiceData@179ece50]" started-at="2025-11-24T20:34:14 GMT-06:00" name="validateModifyServiceData" finished-at="2025-11-24T20:34:19 GMT-06:00" duration-ms="5040" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateModifyServiceData -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:mrs_TestCases.TestModifyServiceData@179ece50]" started-at="2025-11-24T20:34:19 GMT-06:00" name="tearDown" finished-at="2025-11-24T20:34:20 GMT-06:00" duration-ms="253" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- mrs_TestCases.TestModifyServiceData -->
     </test> <!-- Test -->
   </suite> <!-- Suite -->
 </testng-results>

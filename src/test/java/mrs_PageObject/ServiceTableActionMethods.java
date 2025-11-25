@@ -67,7 +67,7 @@ public class ServiceTableActionMethods {
 
 	    WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
 
-	    // ✅ Reset to page 1 if "First" button exists
+	    // Reset to page 1 if "First" button exists
 	    try {
 	        WebElement firstBtn = driver.findElement(By.id("appointmentTypesTable_first"));
 	        if (firstBtn.isDisplayed() && firstBtn.isEnabled()) {
@@ -92,7 +92,7 @@ public class ServiceTableActionMethods {
 	                String sName = cell.getText().trim();
 	                System.out.println("Comparing cell: [" + sName + "] with search: [" + serviceName + "]");
 
-	                // ✅ Normalize both values
+	                // Normalize both values
 	                if (sName.replace("\u00A0", " ").equalsIgnoreCase(serviceName.trim())) {
 	                    System.out.println("✅ Service " + serviceName + " found on page " + pageNumber);
 	                    return pageNumber;
@@ -100,7 +100,7 @@ public class ServiceTableActionMethods {
 	            }
 	        }
 
-	        // ✅ Pagination check
+	        // Pagination check
 	        WebElement nextBtn = driver.findElement(By.id("appointmentTypesTable_next"));
 	        String classAttr = nextBtn.getDomAttribute("class");
 	        nextBtnEnabled = !classAttr.contains("disabled");
@@ -113,7 +113,7 @@ public class ServiceTableActionMethods {
 
 	    } while (nextBtnEnabled);
 
-	    System.out.println("❌ Service name: " + serviceName + " not found in the table.");
+	    System.out.println(" Service name: " + serviceName + " not found in the table.");
 	    return 0;
 	}
 }

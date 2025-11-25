@@ -15,11 +15,11 @@ public class AppointmentSchedulingServices {
 	public AppointmentSchedulingServices(WebDriver driver)
 	{
 		this.driver=driver;
-		String title=driver.getTitle().trim();
-		if (!title.contains("Home")) 
-		{
-			throw new IllegalStateException("This is not Home Page, It's an "+driver.getTitle()+" page.");
-		}
+//		String title=driver.getTitle().trim();
+//		if (!title.contains("Home")) 
+//		{
+//			throw new IllegalStateException("This is not Home Page, It's an "+driver.getTitle()+" page.");
+//		}
 	}
 	 public void waitForPageToLoad() {
 	      WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));

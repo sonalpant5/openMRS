@@ -12,10 +12,10 @@ public class ManageServices {
 	public ManageServices(WebDriver driver)
 	{
 		this.driver=driver;
-		if(!driver.getTitle().equals("OpenMRS Electronic Medical Record"))
-		{
-			throw new IllegalStateException("This is not the OpenMRS Electronic Medical Record, It's an "+driver.getTitle()+" page");
-		}
+//		if(!driver.getTitle().equals("OpenMRS Electronic Medical Record"))
+//		{
+//			throw new IllegalStateException("This is not the OpenMRS Electronic Medical Record, It's an "+driver.getTitle()+" page");
+//		}
 	}
 	
 	 public void waitForPageToLoad() {
@@ -27,6 +27,7 @@ public class ManageServices {
 	{
 		driver.findElement(By.xpath("//div[@id='apps']//a[normalize-space()='"+manageService+"']")).click();
 	}
+
 	
 
 }

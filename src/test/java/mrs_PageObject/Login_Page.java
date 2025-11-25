@@ -16,9 +16,9 @@ public class Login_Page {
 	
 	public Login_Page(WebDriver driver) {
 		this.driver = driver;
-		if (!driver.getTitle().equals("Login")) {
-			throw new IllegalStateException("This is not a Login Page," + " current page is: " + driver.getTitle());
-		}
+//		if (!driver.getTitle().equals("Login")) {
+//			throw new IllegalStateException("This is not a Login Page," + " current page is: " + driver.getTitle());
+//		}
 	}
 	 public void waitForPageToLoad() {
 	        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));

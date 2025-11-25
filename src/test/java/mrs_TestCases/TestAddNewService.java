@@ -1,5 +1,6 @@
 package mrs_TestCases;
 
+import org.testng.Assert;
 import org.testng.annotations.Test;
 
 import mrs_PageObject.AddServicePage;
@@ -7,6 +8,7 @@ import mrs_PageObject.AppointmentSchedulingServices;
 import mrs_PageObject.Login_Page;
 import mrs_PageObject.ManageServices;
 import mrs_library.FrameworkLibrary;
+import utility.RandomDataUtils;
 
 public class TestAddNewService extends FrameworkLibrary {
 	
@@ -27,8 +29,12 @@ public class TestAddNewService extends FrameworkLibrary {
 			
 		AddServicePage asp = new AddServicePage(driver);
 		asp.waitForPageToLoad();
-		//msp.addNewService(RandomDataUtils.randomAlphabets(7), RandomDataUtils.randomNumbers(2), "Test Data");
-		asp.addNewService("jjjjj","30", "Test Data");
+		String newServiceName = RandomDataUtils.randomAlphabets(7);
+		String duration = RandomDataUtils.randomNumbers(2);
+		boolean result = asp.addNewService(newServiceName, duration, "Test Data");
+		//asp.addNewService("jjjjj","30", "Test Data");
+		Assert.assertTrue(result, "Add New Service Failed");
+		
 	}
 
 }
